@@ -1,5 +1,4 @@
-Welcome to the DesignPatterns wiki!!
-[Solution Explorer](DesignPatterns/DesignPatternSolutionExplorer.png)
+[Solution Explorer](https://github.com/bryan1201/DesignPatterns/blob/master/DesignPatternSolutionExplorer.png)
 - 01 [SimpleFactory]Calculator
 - 02 [Strategy]CashRegister
 - 03 [Decorator]Outfit
