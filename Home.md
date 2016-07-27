@@ -1,4 +1,5 @@
-Welcome to the DesignPatterns wiki!
+Welcome to the DesignPatterns wiki!!
+[Solution Explorer](DesignPatterns/DesignPatternSolutionExplorer.png)
 - 01 [SimpleFactory]Calculator
 - 02 [Strategy]CashRegister
 - 03 [Decorator]Outfit
